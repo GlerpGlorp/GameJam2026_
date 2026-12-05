@@ -1,0 +1,1 @@
+Wklej tutaj swój obraz PNG i nazwij go jumpscare.png.\nŚcieżka: assets/images/characters/jumpscare.png\nObraz zostanie rozciągnięty na cały ekran po zakończeniu rozmowy z mamą.\n
